@@ -138,7 +138,8 @@
                 "order": 3,
                 "option": "File type enabled?",
                 "isLeaf": true,
-                "isAncillary": true
+                "isAncillary": true,
+                "iKey": "1ZMwHKs00Di"
             },
             {
                 "key": "1WBK8ar0284",

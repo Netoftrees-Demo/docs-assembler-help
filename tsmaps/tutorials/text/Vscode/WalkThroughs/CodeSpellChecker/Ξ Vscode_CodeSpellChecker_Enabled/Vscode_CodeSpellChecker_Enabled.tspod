@@ -9,7 +9,6 @@
     "iText": "Link to 'Vscode_CodeSpellChecker_Enabled'",
     "___rΩΩt___": {
         "key": "1XUckzk01Yq",
-        "sharedAssetKey": "1XUcn9X00SC",
         "nodes": [
             {
                 "key": "1XUcm4500yW",
@@ -19,18 +18,27 @@
                         "key": "1XUfHJS00B9",
                         "order": 1,
                         "sharedAssetKey": "1XUfLAy00O0",
-                        "isLeaf": true
+                        "nodes": [
+                            {
+                                "key": "1ZNAja2000a",
+                                "order": 1,
+                                "isLeaf": true
+                            }
+                        ]
                     }
                 ]
+            },
+            {
+                "key": "1ZMwZd600ui",
+                "order": 2,
+                "option": "Open Spell Checker Configuration Info?",
+                "sharedAssetKey": "1ZMwqe901Wh",
+                "isLeaf": true,
+                "isAncillary": true
             }
         ]
     },
     "___αssεts___": [
-        {
-            "key": "1XUcn9X00SC",
-            "relativePath": "../_shared/steps/Vscode_CodeSpellChecker_Info_Open.tsstp",
-            "isShared": true
-        },
         {
             "key": "δ-1XUcm4500yW",
             "relativePath": "./δ steps/δ-1XUcm4500yW.tsstp"
@@ -39,6 +47,19 @@
             "key": "1XUfLAy00O0",
             "relativePath": "../_shared/steps/Vscode_CodeSpellChecker_Config_Multiple.tsstp",
             "isShared": true
+        },
+        {
+            "key": "1ZMwqe901Wh",
+            "relativePath": "../_shared/steps/Vscode_CodeSpellChecker_Info_Open.tsstp",
+            "isShared": true
+        },
+        {
+            "key": "δ-1XUckzk01Yq",
+            "relativePath": "./δ steps/δ-1XUckzk01Yq.tsstp"
+        },
+        {
+            "key": "δ-1ZNAja2000a",
+            "relativePath": "./δ steps/δ-1ZNAja2000a.tsstp"
         }
     ]
 }

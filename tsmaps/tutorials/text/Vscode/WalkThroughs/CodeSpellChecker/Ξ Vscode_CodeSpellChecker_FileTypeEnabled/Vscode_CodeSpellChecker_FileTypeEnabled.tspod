@@ -1,0 +1,76 @@
+{
+    "key": "1ZMwHKs00Di ",
+    "token": "Vscodecodespellcheckerfiletypeenabled",
+    "name": "Vscode_CodeSpellChecker_FileTypeEnabled",
+    "created": "2026-11-29T10:51:29.307Z",
+    "list": true,
+    "publishFileName": "Vscode_CodeSpellChecker_FileTypeEnabled",
+    "cachedPath": "d:/GitHub/Netoftrees-Demo/docs-assembler-help/tsmaps/tutorials/text/Vscode/WalkThroughs/CodeSpellChecker/Ξ Vscode_CodeSpellChecker_FileTypeEnabled/Vscode_CodeSpellChecker_FileTypeEnabled.tspod",
+    "isPod": true,
+    "iText": "Link to 'Vscode_CodeSpellChecker_FileTypeEnabled'",
+    "___rΩΩt___": {
+        "key": "1ZN71nt02Sr",
+        "nodes": [
+            {
+                "key": "1XUckzk01Yq",
+                "order": 1,
+                "nodes": [
+                    {
+                        "key": "1XUcm4500yW",
+                        "order": 1,
+                        "nodes": [
+                            {
+                                "key": "1XUfHJS00B9",
+                                "order": 1,
+                                "isLeaf": true
+                            }
+                        ]
+                    },
+                    {
+                        "key": "1ZMy1r001kl",
+                        "order": 2,
+                        "option": "Open Spell Checker Configuration Info?",
+                        "sharedAssetKey": "1ZMy4vF01UQ",
+                        "isLeaf": true,
+                        "isAncillary": true
+                    }
+                ]
+            },
+            {
+                "key": "1ZN77SO01Bw",
+                "order": 2,
+                "option": "Open file?",
+                "isLeaf": true,
+                "isAncillary": true,
+                "iKey": "1NUI2M502B3"
+            }
+        ]
+    },
+    "___αssεts___": [
+        {
+            "key": "δ-1XUcm4500yW",
+            "relativePath": "./δ steps/δ-1XUcm4500yW.tsstp"
+        },
+        {
+            "key": "1ZMy4vF01UQ",
+            "relativePath": "../_shared/steps/Vscode_CodeSpellChecker_Info_Open.tsstp",
+            "isShared": true
+        },
+        {
+            "key": "δ-1XUckzk01Yq",
+            "relativePath": "./δ steps/δ-1XUckzk01Yq.tsstp"
+        },
+        {
+            "key": "δ-1ZN71nt02Sr",
+            "relativePath": "./δ steps/δ-1ZN71nt02Sr.tsstp"
+        },
+        {
+            "key": "δ-1ZN77SO01Bw",
+            "relativePath": "./δ steps/δ-1ZN77SO01Bw.tsstp"
+        },
+        {
+            "key": "δ-1XUfHJS00B9",
+            "relativePath": "./δ steps/δ-1XUfHJS00B9.tsstp"
+        }
+    ]
+}

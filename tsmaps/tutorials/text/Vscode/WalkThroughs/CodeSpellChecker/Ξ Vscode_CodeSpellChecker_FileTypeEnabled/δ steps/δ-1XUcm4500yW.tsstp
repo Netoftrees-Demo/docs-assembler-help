@@ -1,0 +1,10 @@
+¬import il from "../../../../../../_shared/variables/imageLinks"
+
+
+3. In the **Spell Checker Configuration info Panel** make sure the file matches the one you want to check. *- yellow rectangle*
+
+4. If spell checking is enabled, the **Enabled:** property will say **Yes**. *- green ring* 
+
+5. If the **Spell Checker Configuration info Panel** is hidden click its *Activity Button** to reshow it. *- orange ring* 
+
+3. {{::il.Vscode_CodeSpellChecker_Info_Panel_img}}
