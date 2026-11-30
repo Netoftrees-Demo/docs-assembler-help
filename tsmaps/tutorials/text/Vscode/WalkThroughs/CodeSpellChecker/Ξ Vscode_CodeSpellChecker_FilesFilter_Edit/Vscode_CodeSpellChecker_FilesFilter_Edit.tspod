@@ -1,0 +1,85 @@
+{
+    "key": "1ZVCDsL0266 ",
+    "token": "Vscodecodespellcheckerfilesfilteredit",
+    "name": "Vscode_CodeSpellChecker_FilesFilter_Edit",
+    "created": "2026-11-30T20:44:24.397Z",
+    "list": true,
+    "cachedPath": "d:/GitHub/Netoftrees-Demo/docs-assembler-help/tsmaps/tutorials/text/Vscode/WalkThroughs/CodeSpellChecker/Ξ Vscode_CodeSpellChecker_FilesFilter_Edit/Vscode_CodeSpellChecker_FilesFilter_Edit.tspod",
+    "isPod": true,
+    "iText": "Link to 'Vscode_CodeSpellChecker_FilesFilter_Edit'",
+    "___rΩΩt___": {
+        "key": "1ZVCEwM01Y5",
+        "nodes": [
+            {
+                "key": "1ZVCGUB027Z",
+                "order": 1,
+                "nodes": [
+                    {
+                        "key": "1ZVCNnf00Yy",
+                        "order": 1,
+                        "nodes": [
+                            {
+                                "key": "1ZVD0cI02WW",
+                                "order": 1,
+                                "isLeaf": true
+                            },
+                            {
+                                "key": "1ZVDaJ700Gf",
+                                "order": 2,
+                                "option": "Save?",
+                                "isLeaf": true,
+                                "isAncillary": true,
+                                "iKey": "1LW68xy01TF"
+                            }
+                        ]
+                    },
+                    {
+                        "key": "1ZVDNvj01Tg",
+                        "order": 2,
+                        "option": "How?",
+                        "isLeaf": true,
+                        "isAncillary": true
+                    }
+                ]
+            },
+            {
+                "key": "1ZVD8gV011a",
+                "order": 2,
+                "option": ".cspell.json file?",
+                "isLeaf": true,
+                "isAncillary": true,
+                "iKey": "1Ra9dVM01h2"
+            }
+        ]
+    },
+    "___αssεts___": [
+        {
+            "key": "δ-1ZVCEwM01Y5",
+            "relativePath": "./δ steps/δ-1ZVCEwM01Y5.tsstp"
+        },
+        {
+            "key": "δ-1ZVCGUB027Z",
+            "relativePath": "./δ steps/δ-1ZVCGUB027Z.tsstp"
+        },
+        {
+            "key": "δ-1ZVCNnf00Yy",
+            "relativePath": "./δ steps/δ-1ZVCNnf00Yy.tsstp"
+        },
+        {
+            "key": "δ-1ZVD0cI02WW",
+            "relativePath": "./δ steps/δ-1ZVD0cI02WW.tsstp"
+        },
+        {
+            "key": "δ-1ZVD8gV011a",
+            "relativePath": "./δ steps/δ-1ZVD8gV011a.tsstp"
+        },
+        {
+            "key": "δ-1ZVDNvj01Tg",
+            "relativePath": "./δ steps/δ-1ZVDNvj01Tg.tsstp"
+        },
+        {
+            "key": "δ-1ZVDaJ700Gf",
+            "relativePath": "./δ steps/δ-1ZVDaJ700Gf.tsstp"
+        }
+    ]
+}
