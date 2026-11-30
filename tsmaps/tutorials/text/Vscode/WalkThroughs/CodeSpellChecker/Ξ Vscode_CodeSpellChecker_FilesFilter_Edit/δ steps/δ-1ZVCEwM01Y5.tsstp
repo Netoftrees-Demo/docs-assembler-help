@@ -1,5 +1,5 @@
 
-#### Edit the Code Spell Checker filter
+#### Edit the Code Spell Checker file filter
 
 1. open `.cspell.json` in the project root.
 

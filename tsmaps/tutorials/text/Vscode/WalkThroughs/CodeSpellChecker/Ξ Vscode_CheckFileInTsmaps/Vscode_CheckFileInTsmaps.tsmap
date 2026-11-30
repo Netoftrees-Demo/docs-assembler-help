@@ -26,82 +26,42 @@
                                 "iKey": "1WaPHfn01Eo"
                             },
                             {
-                                "key": "1WaNsgO01ZI",
+                                "key": "1ZVET6Z00NS",
                                 "order": 2,
                                 "option": "Edit filter?",
                                 "isAncillary": true,
+                                "iKey": "1ZVCDsL0266",
+                                "isInline": true,
                                 "nodes": [
                                     {
-                                        "key": "1WaOA3R02Xm",
+                                        "key": "1ZVEdne005Q",
                                         "order": 1,
+                                        "option": "Not workding?",
+                                        "isAncillary": true,
                                         "nodes": [
                                             {
-                                                "key": "1Wjkw2G004K",
+                                                "key": "1ZVF6ZY01nU",
                                                 "order": 1,
-                                                "nodes": [
-                                                    {
-                                                        "key": "1WjoaeJ0279",
-                                                        "order": 1,
-                                                        "nodes": [
-                                                            {
-                                                                "key": "1WkGG2x00cM",
-                                                                "order": 1,
-                                                                "option": "Not workding?",
-                                                                "isAncillary": true,
-                                                                "nodes": [
-                                                                    {
-                                                                        "key": "1Wk6OMY00VH",
-                                                                        "order": 1,
-                                                                        "option": "Check Docs Assembler configuration",
-                                                                        "isLeaf": true,
-                                                                        "isAncillary": true
-                                                                    },
-                                                                    {
-                                                                        "key": "1WmLYGk01Kd",
-                                                                        "order": 2,
-                                                                        "option": "Check for multiple .cspell.json files",
-                                                                        "sharedAssetKey": "1XUdls601ef",
-                                                                        "isLeaf": true,
-                                                                        "isAncillary": true
-                                                                    },
-                                                                    {
-                                                                        "key": "1WmPjHq02N5",
-                                                                        "order": 3,
-                                                                        "option": "Check the contents of the .cspell.json file",
-                                                                        "isLeaf": true,
-                                                                        "isAncillary": true,
-                                                                        "iKey": "1WmQ3Tm01K3"
-                                                                    }
-                                                                ]
-                                                            }
-                                                        ]
-                                                    },
-                                                    {
-                                                        "key": "1Wk6Hrk00E3",
-                                                        "order": 2,
-                                                        "option": "Save?",
-                                                        "isLeaf": true,
-                                                        "isAncillary": true,
-                                                        "iKey": "1LW68xy01TF"
-                                                    }
-                                                ]
-                                            },
-                                            {
-                                                "key": "1Wjr45c00oi",
-                                                "order": 2,
-                                                "option": "How?",
+                                                "option": "Check Docs Assembler configuration",
                                                 "isLeaf": true,
                                                 "isAncillary": true
+                                            },
+                                            {
+                                                "key": "1ZVFKA101KU",
+                                                "order": 2,
+                                                "option": "Check for multiple .cspell.json files",
+                                                "isLeaf": true,
+                                                "isAncillary": true
+                                            },
+                                            {
+                                                "key": "1ZVFMsZ00QS",
+                                                "order": 3,
+                                                "option": "Check the contents of the .cspell.json file",
+                                                "isLeaf": true,
+                                                "isAncillary": true,
+                                                "iKey": "1WmQ3Tm01K3"
                                             }
                                         ]
-                                    },
-                                    {
-                                        "key": "1Wjki2n009J",
-                                        "order": 2,
-                                        "option": ".cspell.json file?",
-                                        "isLeaf": true,
-                                        "isAncillary": true,
-                                        "iKey": "1Ra9dVM01h2"
                                     }
                                 ]
                             }
@@ -137,53 +97,28 @@
             "relativePath": "./δ steps/δ-1WaTRal01pl.tsstp"
         },
         {
-            "key": "δ-1WaNsgO01ZI",
-            "relativePath": "./δ steps/δ-1WaNsgO01ZI.tsstp"
-        },
-        {
-            "key": "δ-1WaOA3R02Xm",
-            "relativePath": "./δ steps/δ-1WaOA3R02Xm.tsstp"
-        },
-        {
-            "key": "δ-1Wjkw2G004K",
-            "relativePath": "./δ steps/δ-1Wjkw2G004K.tsstp"
-        },
-        {
-            "key": "δ-1WjoaeJ0279",
-            "relativePath": "./δ steps/δ-1WjoaeJ0279.tsstp"
-        },
-        {
-            "key": "δ-1WkGG2x00cM",
-            "relativePath": "./δ steps/δ-1WkGG2x00cM.tsstp"
-        },
-        {
-            "key": "δ-1Wk6OMY00VH",
-            "relativePath": "./δ steps/δ-1Wk6OMY00VH.tsstp"
-        },
-        {
-            "key": "δ-1Wk6Hrk00E3",
-            "relativePath": "./δ steps/δ-1Wk6Hrk00E3.tsstp"
-        },
-        {
-            "key": "δ-1Wjr45c00oi",
-            "relativePath": "./δ steps/δ-1Wjr45c00oi.tsstp"
-        },
-        {
-            "key": "δ-1Wjki2n009J",
-            "relativePath": "./δ steps/δ-1Wjki2n009J.tsstp"
-        },
-        {
             "key": "δ-1WaNN0F01Gc",
             "relativePath": "./δ steps/δ-1WaNN0F01Gc.tsstp"
         },
         {
-            "key": "1XUdls601ef",
-            "relativePath": "../_shared/steps/Vscode_CodeSpellChecker_Config_Multiple.tsstp",
-            "isShared": true
+            "key": "δ-1ZVET6Z00NS",
+            "relativePath": "./δ steps/δ-1ZVET6Z00NS.tsstp"
         },
         {
-            "key": "δ-1WmPjHq02N5",
-            "relativePath": "./δ steps/δ-1WmPjHq02N5.tsstp"
+            "key": "δ-1ZVEdne005Q",
+            "relativePath": "./δ steps/δ-1ZVEdne005Q.tsstp"
+        },
+        {
+            "key": "δ-1ZVF6ZY01nU",
+            "relativePath": "./δ steps/δ-1ZVF6ZY01nU.tsstp"
+        },
+        {
+            "key": "δ-1ZVFKA101KU",
+            "relativePath": "./δ steps/δ-1ZVFKA101KU.tsstp"
+        },
+        {
+            "key": "δ-1ZVFMsZ00QS",
+            "relativePath": "./δ steps/δ-1ZVFMsZ00QS.tsstp"
         }
     ]
 }
