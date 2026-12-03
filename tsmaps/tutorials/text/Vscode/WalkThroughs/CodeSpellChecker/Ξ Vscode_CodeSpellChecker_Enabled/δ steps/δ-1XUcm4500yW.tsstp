@@ -1,2 +1,4 @@
-> **Note:** If more than one `.cspell.json` configuration file is found, **Code Spell Checker** can ignore all of them.
+2. If the **Code Spell Checker** panel opens it is enabled. 
+
+If the panel doesn't open, reinstall the **Code Spell Checker** extension.
 

@@ -18,13 +18,15 @@
                         "key": "1XUfHJS00B9",
                         "order": 1,
                         "sharedAssetKey": "1XUfLAy00O0",
-                        "nodes": [
-                            {
-                                "key": "1ZNAja2000a",
-                                "order": 1,
-                                "isLeaf": true
-                            }
-                        ]
+                        "isLeaf": true
+                    },
+                    {
+                        "key": "1ZmrkDx02Bk",
+                        "order": 2,
+                        "option": "Reinstall Code Spell Checker?",
+                        "isLeaf": true,
+                        "isAncillary": true,
+                        "iKey": "1ZmsRcE01XH"
                     }
                 ]
             },
@@ -58,8 +60,8 @@
             "relativePath": "./δ steps/δ-1XUckzk01Yq.tsstp"
         },
         {
-            "key": "δ-1ZNAja2000a",
-            "relativePath": "./δ steps/δ-1ZNAja2000a.tsstp"
+            "key": "δ-1ZmrkDx02Bk",
+            "relativePath": "./δ steps/δ-1ZmrkDx02Bk.tsstp"
         }
     ]
 }

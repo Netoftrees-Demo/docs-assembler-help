@@ -2,6 +2,9 @@
 ¬import vs from "../../../../../../_shared/variables/Vscode_Snippets"
 
 
+> **Note:** If more than one `.cspell.json` configuration file is found, **Code Spell Checker** can ignore all of them.
+
+
 ### Check for multiple .cspell.json files in workspace
 
 1. {{::vs.Vscode_OpenSearch_1}} *- red ring*
