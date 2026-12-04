@@ -9,12 +9,50 @@
     "iText": "Link to 'Vscode_CodeSpellChecker_ReInstall'",
     "___rΩΩt___": {
         "key": "1Zmsb2k00cl",
-        "isLeaf": true
+        "nodes": [
+            {
+                "key": "1Zsketm00tv",
+                "order": 1,
+                "nodes": [
+                    {
+                        "key": "1ZskfnH01QL",
+                        "order": 1,
+                        "nodes": [
+                            {
+                                "key": "1ZsqYRm010h",
+                                "order": 1
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "key": "1ZskwAC02OL",
+                "order": 2,
+                "option": "Extensions?",
+                "sharedAssetKey": "1Zsl2hH01au",
+                "isLeaf": true,
+                "isAncillary": true
+            }
+        ]
     },
     "___αssεts___": [
         {
             "key": "δ-1Zmsb2k00cl",
             "relativePath": "./δ steps/δ-1Zmsb2k00cl.tsstp"
+        },
+        {
+            "key": "δ-1Zsketm00tv",
+            "relativePath": "./δ steps/δ-1Zsketm00tv.tsstp"
+        },
+        {
+            "key": "δ-1ZskfnH01QL",
+            "relativePath": "./δ steps/δ-1ZskfnH01QL.tsstp"
+        },
+        {
+            "key": "1Zsl2hH01au",
+            "relativePath": "../../../_shared/steps/VscodeOpenExtensions.tsstp",
+            "isShared": true
         }
     ]
 }

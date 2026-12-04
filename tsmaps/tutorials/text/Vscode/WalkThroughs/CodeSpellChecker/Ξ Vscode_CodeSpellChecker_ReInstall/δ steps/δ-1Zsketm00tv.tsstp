@@ -1,0 +1,19 @@
+¬import il from "../../../../../../_shared/variables/imageLinks"
+
+
+2.  In the **Installed** list. *- orange/mauve rectangles*
+
+3.  Locate the **Code Spell Checker** extension (publisher: **Street Side Software**). *- green rectangle*
+
+> Alternatively, to filter the installed extensions, in the search box at the top of the Extensions view, type `Code Spell Checker`. *- yellow rectangle*
+
+4.  Click the **Code Spell Checker** extension. *- green rectangle*
+
+5.  The **Code Spell Checker** extension view is displayed. *- purple rectangle*
+
+6.  Click the **Uninstall** button.
+
+7. If you are prompted to **Restart Extensions**. Click this button to complete the uninstall process.
+
+{{::il.Vscode_CodeSpellChecker_Uninstall_img}}
+

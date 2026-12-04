@@ -1,4 +1,4 @@
-¬import vs from "../variables/Vscode_Snippets"
+¬import vs from ".././../../../_shared/variables/Vscode_Snippets"
 
 
 ### Open Vscode Extensions
