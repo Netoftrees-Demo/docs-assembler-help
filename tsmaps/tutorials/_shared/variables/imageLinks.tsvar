@@ -419,6 +419,9 @@
 ¬Vscode_CloseAllWindows_Confirm_url: ../../../assets/images/Vscode/Vscode_CloseAllWindows_Confirm.png
 ¬Vscode_CloseAllWindows_Confirm_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_CloseAllWindows_Confirm_url}})
 
+¬Vscode_ExtensionsFolder_url: ../../../assets/images/Vscode/Vscode_ExtensionsFolder.png
+¬Vscode_ExtensionsFolder_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_ExtensionsFolder_url}})
+
 ¬Vscode_InstallCodeSpellChecker_1_url: ../../../assets/images/Vscode/vscode_InstallCodeSpellChecker_1.png
 ¬Vscode_InstallCodeSpellChecker_1_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_InstallCodeSpellChecker_1_url}})
 

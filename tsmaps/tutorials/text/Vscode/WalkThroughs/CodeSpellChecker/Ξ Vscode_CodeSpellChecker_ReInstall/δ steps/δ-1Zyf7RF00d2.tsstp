@@ -1,3 +1,5 @@
+¬import il from "../../../../../../_shared/variables/imageLinks"
+
 
 3. Paste `%USERPROFILE%\.vscode\extensions` into the **File Explorer Address Bar**. **Windows** will take you to the correct location. *- red rectangle*
 
@@ -8,4 +10,6 @@
 5. Look for other `streetsidesoftware.code-spell-checker-*` folders. In the image below **British English** is also installed. *- orange rectangle*
 
 6.  Delete those folders too.
+
+{{::il.Vscode_ExtensionsFolder_img}}
 
