@@ -20,7 +20,30 @@
                         "nodes": [
                             {
                                 "key": "1ZsqYRm010h",
-                                "order": 1
+                                "order": 1,
+                                "nodes": [
+                                    {
+                                        "key": "1Zyf7RF00d2",
+                                        "order": 1,
+                                        "isLeaf": true
+                                    },
+                                    {
+                                        "key": "1ZyiOzm01sB",
+                                        "order": 2,
+                                        "option": "File Explorer?",
+                                        "isLeaf": true,
+                                        "isAncillary": true,
+                                        "iKey": "1NVXujC00lw"
+                                    }
+                                ]
+                            },
+                            {
+                                "key": "1ZyfG9Y00HO",
+                                "order": 2,
+                                "option": "Close VS Code?",
+                                "isLeaf": true,
+                                "isAncillary": true,
+                                "iKey": "1Zy4JT901Fv"
                             }
                         ]
                     }
@@ -53,6 +76,22 @@
             "key": "1Zsl2hH01au",
             "relativePath": "../../../_shared/steps/VscodeOpenExtensions.tsstp",
             "isShared": true
+        },
+        {
+            "key": "δ-1ZsqYRm010h",
+            "relativePath": "./δ steps/δ-1ZsqYRm010h.tsstp"
+        },
+        {
+            "key": "δ-1Zyf7RF00d2",
+            "relativePath": "./δ steps/δ-1Zyf7RF00d2.tsstp"
+        },
+        {
+            "key": "δ-1ZyfG9Y00HO",
+            "relativePath": "./δ steps/δ-1ZyfG9Y00HO.tsstp"
+        },
+        {
+            "key": "δ-1ZyiOzm01sB",
+            "relativePath": "./δ steps/δ-1ZyiOzm01sB.tsstp"
         }
     ]
 }

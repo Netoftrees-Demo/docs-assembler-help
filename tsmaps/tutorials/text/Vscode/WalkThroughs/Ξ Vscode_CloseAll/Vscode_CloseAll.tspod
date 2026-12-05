@@ -1,0 +1,77 @@
+{
+    "key": "1Zy4JT901Fv ",
+    "token": "Vscodecloseall",
+    "name": "Vscode_CloseAll",
+    "created": "2026-12-05T19:14:53.019Z",
+    "list": true,
+    "cachedPath": "d:/GitHub/Netoftrees-Demo/docs-assembler-help/tsmaps/tutorials/text/Vscode/WalkThroughs/Ξ Vscode_CloseAll/Vscode_CloseAll.tspod",
+    "isPod": true,
+    "iText": "Link to 'Vscode_CloseAll'",
+    "___rΩΩt___": {
+        "key": "1Zy4coP013v",
+        "nodes": [
+            {
+                "key": "1Zy52sV01Ea",
+                "order": 1,
+                "nodes": [
+                    {
+                        "key": "1ZyP9rQ012E",
+                        "order": 1,
+                        "option": "Close one at a time?",
+                        "isAncillary": true,
+                        "nodes": [
+                            {
+                                "key": "1ZyedEq01Hl",
+                                "order": 1,
+                                "sharedAssetKey": "1ZyeeK1004t",
+                                "isLeaf": true
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "key": "1ZyP7sl012V",
+                "order": 2,
+                "option": "Close all?",
+                "isAncillary": true,
+                "nodes": [
+                    {
+                        "key": "1ZyewZi00Xk",
+                        "order": 1,
+                        "sharedAssetKey": "1ZyezAk02Lp",
+                        "isLeaf": true
+                    }
+                ]
+            }
+        ]
+    },
+    "___αssεts___": [
+        {
+            "key": "δ-1Zy4coP013v",
+            "relativePath": "./δ steps/δ-1Zy4coP013v.tsstp"
+        },
+        {
+            "key": "δ-1Zy52sV01Ea",
+            "relativePath": "./δ steps/δ-1Zy52sV01Ea.tsstp"
+        },
+        {
+            "key": "δ-1ZyP7sl012V",
+            "relativePath": "./δ steps/δ-1ZyP7sl012V.tsstp"
+        },
+        {
+            "key": "δ-1ZyP9rQ012E",
+            "relativePath": "./δ steps/δ-1ZyP9rQ012E.tsstp"
+        },
+        {
+            "key": "1ZyeeK1004t",
+            "relativePath": "../../_shared/steps/Vscode_SaveOpenFiles.tsstp",
+            "isShared": true
+        },
+        {
+            "key": "1ZyezAk02Lp",
+            "relativePath": "../../_shared/steps/Vscode_SaveOpenFiles.tsstp",
+            "isShared": true
+        }
+    ]
+}

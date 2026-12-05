@@ -1,0 +1,13 @@
+¬import il from "../../../../../_shared/variables/imageLinks"
+
+
+#### Close windows together
+
+1. Right click the **VS Code** icon in the **Taskbar** . *- yellow rectangle*
+
+2. The **Jump List** menu opens. *- orange rectangle*
+
+3. Select **Close all windows** to close all instances of **VS Code**.
+
+{{::il.Vscode_CloseAllWindows_img}}
+

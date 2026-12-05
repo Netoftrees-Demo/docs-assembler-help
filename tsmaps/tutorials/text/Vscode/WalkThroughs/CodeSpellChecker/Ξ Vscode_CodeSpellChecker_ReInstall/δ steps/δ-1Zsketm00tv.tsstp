@@ -1,13 +1,15 @@
 ¬import il from "../../../../../../_shared/variables/imageLinks"
 
 
-2.  In the **Installed** list. *- orange/mauve rectangles*
+2. Locate the **Installed** list. *- orange/mauve rectangles*
 
-3.  Locate the **Code Spell Checker** extension (publisher: **Street Side Software**). *- green rectangle*
+> **Note:** For clarity in the image below the **Installed** list is expanded and the **Recommended**, **Enabled** and **Disabled** lists are collapsed.
+
+3.  In the **Installed** list locate the **Code Spell Checker** extension (publisher: **Street Side Software**). *- green rectangle*
 
 > Alternatively, to filter the installed extensions, in the search box at the top of the Extensions view, type `Code Spell Checker`. *- yellow rectangle*
 
-4.  Click the **Code Spell Checker** extension. *- green rectangle*
+4.  Click the **Code Spell Checker** extension tile to open its details view. *- green rectangle*
 
 5.  The **Code Spell Checker** extension view is displayed. *- purple rectangle*
 

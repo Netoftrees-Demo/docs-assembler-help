@@ -1,0 +1,11 @@
+
+3. Paste `%USERPROFILE%\.vscode\extensions` into the **File Explorer Address Bar**. **Windows** will take you to the correct location. *- red rectangle*
+
+3.  Inside the **extensions** folder, look for a folder named `streetsidesoftware.code-spell-checker-*` (the version number will follow the hyphen). In the image below the version is **4.10.0**. *- yellow rectangle*
+
+4.  Delete that folder.
+
+5. Look for other `streetsidesoftware.code-spell-checker-*` folders. In the image below **British English** is also installed. *- orange rectangle*
+
+6.  Delete those folders too.
+

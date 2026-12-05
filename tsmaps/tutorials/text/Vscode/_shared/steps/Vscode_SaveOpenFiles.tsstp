@@ -1,0 +1,7 @@
+¬import il from "../../../../_shared/variables/imageLinks"
+
+
+4. If there are any unsaved files in a VS Code instance you will be prompted with a dialogue as to whether you want to save each file or not. *- red rectangle*
+
+{{::il.Vscode_CloseAllWindows_Confirm_img}}
+

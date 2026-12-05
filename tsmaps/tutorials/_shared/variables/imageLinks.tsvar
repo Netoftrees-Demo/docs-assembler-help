@@ -410,6 +410,15 @@
 ¬Vscode_CreateFile_3_url: ../../../assets/images/Vscode/vscode_CreateFile_3.png
 ¬Vscode_CreateFile_3_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_CreateFile_3_url}})
 
+¬Vscode_CloseWindow_url: ../../../assets/images/Vscode/Vscode_CloseWindow.png
+¬Vscode_CloseWindow_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_CloseWindow_url}})
+
+¬Vscode_CloseAllWindows_url: ../../../assets/images/Vscode/Vscode_CloseAllWindows.png
+¬Vscode_CloseAllWindows_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_CloseAllWindows_url}})
+
+¬Vscode_CloseAllWindows_Confirm_url: ../../../assets/images/Vscode/Vscode_CloseAllWindows_Confirm.png
+¬Vscode_CloseAllWindows_Confirm_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_CloseAllWindows_Confirm_url}})
+
 ¬Vscode_InstallCodeSpellChecker_1_url: ../../../assets/images/Vscode/vscode_InstallCodeSpellChecker_1.png
 ¬Vscode_InstallCodeSpellChecker_1_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_InstallCodeSpellChecker_1_url}})
 

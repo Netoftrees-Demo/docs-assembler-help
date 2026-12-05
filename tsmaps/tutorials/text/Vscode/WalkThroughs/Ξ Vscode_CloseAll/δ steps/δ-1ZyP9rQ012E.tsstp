@@ -1,0 +1,14 @@
+¬import il from "../../../../../_shared/variables/imageLinks"
+
+
+#### Close windows individually
+
+1. Hover the mouse over the **VS Code** icon in the **Taskbar** . *- red rectangle*
+
+2. The **VS Code Thumbnail Previews** are displayed. *- orange rectangle*
+
+3. Hover the mouse over a **Thumbnail** to show the **Close** button. *- yellow rectangle*
+
+4. Click the **Close** button to close that instance of **VS Code**.
+
+{{::il.Vscode_CloseWindow_img}}
