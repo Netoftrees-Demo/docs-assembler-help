@@ -1,0 +1,17 @@
+¬import il from "../../../../../../_shared/variables/imageLinks"
+
+
+2. Find the `ignorePaths` property, its value should be an array. *- red rectangle*
+
+3. Check whether any pattern matches your file's path.
+
+```json
+    "ignorePaths": [
+        "tsmaps/**/notes.md"
+    ],
+```
+
+> In the image below, `ignorePaths` contains `"tsmaps/**/notes.md"`, which excludes all files called `notes.md` in the `tsmaps/` folder. *- red rectangle*
+
+{{::il.Vscode_CodeSpellChecker_IgnorePaths_img}}
+

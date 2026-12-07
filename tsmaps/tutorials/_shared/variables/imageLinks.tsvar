@@ -551,6 +551,9 @@
 ¬Vscode_CodeSpellChecker_Uninstall_url: ../../../assets/images/Vscode/Vscode_CodeSpellChecker_Uninstall.png
 ¬Vscode_CodeSpellChecker_Uninstall_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_CodeSpellChecker_Uninstall_url}})
 
+¬Vscode_CodeSpellChecker_IgnorePaths_url: ../../../assets/images/Vscode/Vscode_CodeSpellChecker_IgnorePaths.png
+¬Vscode_CodeSpellChecker_IgnorePaths_img: ![Install Docs Assembler dialogue in vscode]({{::Vscode_CodeSpellChecker_IgnorePaths_url}})
+
 ¬GitHub_ForkButton_url: ../../../assets/images/GitHub/GitHub_ForkButton.png
 ¬GitHub_ForkButton_img: ![Vscode - empty]({{::GitHub_ForkButton_url}})
 

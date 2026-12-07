@@ -1,0 +1,54 @@
+{
+    "key": "1a9u4Mh01i3 ",
+    "token": "Vscodecodespellcheckerfileexcluded",
+    "name": "Vscode_CodeSpellChecker_FileExcluded",
+    "created": "2026-12-07T19:49:27.711Z",
+    "list": true,
+    "cachedPath": "d:/GitHub/Netoftrees-Demo/docs-assembler-help/tsmaps/tutorials/text/Vscode/WalkThroughs/CodeSpellChecker/Ξ Vscode_CodeSpellChecker_FileExcluded/Vscode_CodeSpellChecker_FileExcluded.tspod",
+    "isPod": true,
+    "iText": "Link to 'Vscode_CodeSpellChecker_FileExcluded'",
+    "___rΩΩt___": {
+        "key": "1a9uFz600VT",
+        "nodes": [
+            {
+                "key": "1a9uGyT01tM",
+                "order": 1,
+                "nodes": [
+                    {
+                        "key": "1aA8bcF00Py",
+                        "order": 1,
+                        "option": "Patterns?",
+                        "isLeaf": true,
+                        "isAncillary": true
+                    }
+                ]
+            },
+            {
+                "key": "1aAJVtf00VS",
+                "order": 2,
+                "option": ".cspell.json file?",
+                "isLeaf": true,
+                "isAncillary": true,
+                "iKey": "1Ra9dVM01h2"
+            }
+        ]
+    },
+    "___αssεts___": [
+        {
+            "key": "δ-1a9uFz600VT",
+            "relativePath": "./δ steps/δ-1a9uFz600VT.tsstp"
+        },
+        {
+            "key": "δ-1a9uGyT01tM",
+            "relativePath": "./δ steps/δ-1a9uGyT01tM.tsstp"
+        },
+        {
+            "key": "δ-1aA8bcF00Py",
+            "relativePath": "./δ steps/δ-1aA8bcF00Py.tsstp"
+        },
+        {
+            "key": "δ-1aAJVtf00VS",
+            "relativePath": "./δ steps/δ-1aAJVtf00VS.tsstp"
+        }
+    ]
+}

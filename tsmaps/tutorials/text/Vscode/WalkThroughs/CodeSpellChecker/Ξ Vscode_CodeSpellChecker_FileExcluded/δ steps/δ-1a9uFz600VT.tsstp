@@ -1,0 +1,4 @@
+### Check if a file is excluded from spell checking
+
+1. Open `.cspell.json` in the workspace root.
+

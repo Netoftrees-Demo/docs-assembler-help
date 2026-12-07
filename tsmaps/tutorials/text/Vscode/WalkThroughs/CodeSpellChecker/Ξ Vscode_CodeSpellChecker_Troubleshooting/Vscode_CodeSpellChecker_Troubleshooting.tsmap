@@ -146,7 +146,8 @@
                 "order": 4,
                 "option": "File excluded?",
                 "isLeaf": true,
-                "isAncillary": true
+                "isAncillary": true,
+                "iKey": "1a9u4Mh01i3"
             },
             {
                 "key": "1WBKQrN01dy",

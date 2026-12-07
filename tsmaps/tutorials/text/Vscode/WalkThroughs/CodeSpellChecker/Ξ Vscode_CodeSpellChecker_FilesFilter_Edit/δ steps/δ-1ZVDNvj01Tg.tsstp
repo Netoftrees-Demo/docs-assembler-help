@@ -4,31 +4,18 @@
 #### Understanding filter patterns (the glob)
 
 ```json
-"files": [
-    "tsmaps/**/*.tsstp",
-    "tsmaps/**/*.tsvar"
-],
+    "ignorePaths": [
+        "tsmaps/**/notes.md"
+    ],
 ```
 
-The text inside each entry e.g. `"tsmaps/**/*.tsvar"` in the array is called a **glob pattern**. 
+The text inside each entry e.g. `"tsmaps/**/notes.md"` in the array is called a **glob pattern**. 
 It works like a wildcard:
 - `*` means “anything here.”
 - `**` means “any folder depth.”
-- So `"tsmaps/**/*.tsstp"` means: *“Look inside the `tsmaps` folder and every subfolder, for any file ending in `.tsstp`.”*
+- So `"tsmaps/**/notes.md"` means: *“Look inside the `tsmaps` folder and every subfolder, for any file called `notes.md`.”*
 
-> **Note:** The paths in the `files` array are relative to the location of the `.cspell.json` file, the project root, so`"tsmaps/**"` points to the `tsmaps` folder in the project root.
-
-#### Add a new pattern
-
-If your file is in a different folder, add a new line to the list. For example, to also analyse Markdown files in a `notes` folder on the project root, you would edit the array to look like this:
-
-```json
-"files": [
-    "tsmaps/**/*.tsstp",
-    "tsmaps/**/*.tsvar",
-    "notes/**/*.md"
-],
-```
+> **Note:** The paths in the `ignorePaths` array are relative to the location of the `.cspell.json` file, the project root, so`"tsmaps/**"` points to the `tsmaps` folder in the project root.
 
 {{::vs.Vscode_JsonArray_CommaGoldenRule}}
 
